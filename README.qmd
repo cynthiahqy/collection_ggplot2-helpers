@@ -1,5 +1,5 @@
 ---
-title: Images for Crossmaps Project
+title: Images for ggplot2 Helpers
 format: gfm
 code-copy: true
 ---
@@ -11,7 +11,7 @@ Run these commands from inside the target repo (i.e. the one you want these imag
 To add the contents of the latest commit of the default branch of this repo as the folder `images/`:
 
 ```zsh
-git submodule add <repo-url.git> images
+git submodule add https://github.com/cynthiahqy/collection_ggplot2-helpers.git images
 ```
 
 Updating contents to match the latest commit:

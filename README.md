@@ -1,4 +1,4 @@
-# Images for Crossmaps Project
+# Images for ggplot2 Helpers
 
 
 ## Submoduling Instructions
@@ -10,7 +10,7 @@ To add the contents of the latest commit of the default branch of this
 repo as the folder `images/`:
 
 ``` zsh
-git submodule add <repo-url.git> images
+git submodule add https://github.com/cynthiahqy/collection_ggplot2-helpers.git images
 ```
 
 Updating contents to match the latest commit:
@@ -66,6 +66,50 @@ To skip the render when you commit add the `--no-verify` flag:
 ## Graphics
 
 ## Illustrations
+
+illustrations/ggplot2-helper-design-principles-summary.png
+
+![](illustrations/ggplot2-helper-design-principles-summary.png)
+
+illustrations/ggplot2-helper-docs.png
+
+![](illustrations/ggplot2-helper-docs.png)
+
+illustrations/ggplot2-helper-interface.png
+
+![](illustrations/ggplot2-helper-interface.png)
+
+illustrations/ggplot2-helper-internals.png
+
+![](illustrations/ggplot2-helper-internals.png)
+
+illustrations/ggplot2-helper-machine-grammar.png
+
+![](illustrations/ggplot2-helper-machine-grammar.png)
+
+illustrations/ggplot2-helper-machine-overview.png
+
+![](illustrations/ggplot2-helper-machine-overview.png)
+
+illustrations/ggplot2-helper-machine-singleslot.png
+
+![](illustrations/ggplot2-helper-machine-singleslot.png)
+
+illustrations/ggplot2-helper-machine-switchboard.png
+
+![](illustrations/ggplot2-helper-machine-switchboard.png)
+
+illustrations/ggplot2-helper-replace-vert.png
+
+![](illustrations/ggplot2-helper-replace-vert.png)
+
+illustrations/ggplot2-helper-replace.png
+
+![](illustrations/ggplot2-helper-replace.png)
+
+illustrations/ggplot2-helper-wrapped.png
+
+![](illustrations/ggplot2-helper-wrapped.png)
 
 ## Plots
 
